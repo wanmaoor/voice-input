@@ -1,0 +1,5 @@
+qwen-asr
+torch
+fastapi
+uvicorn[standard]
+python-multipart
